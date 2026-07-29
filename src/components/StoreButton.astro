@@ -1,0 +1,5 @@
+---
+import { siteConfig } from "../config/site";
+---
+
+{siteConfig.appStoreUrl ? <a class="app-store-badge" data-store-link href={siteConfig.appStoreUrl.href} target="_blank" rel="noreferrer" aria-label="前往 App Store 下载 i足球"><img src="/images/download-on-the-app-store.svg" width="143" height="48" alt="Download on the App Store" /></a> : <span class="store-button" data-store-link aria-disabled="true">即将上线</span>}

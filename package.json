@@ -20,6 +20,7 @@
     "@astrojs/check": "0.9.10",
     "@axe-core/playwright": "4.12.1",
     "@playwright/test": "1.62.0",
+    "@types/node": "25.9.5",
     "typescript": "6.0.3",
     "vitest": "4.1.10"
   }

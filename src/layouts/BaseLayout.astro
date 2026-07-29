@@ -1,0 +1,37 @@
+---
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import { siteConfig } from "../config/site";
+import "../styles/global.css";
+
+interface Props { title?: string; description?: string; }
+
+const { title = siteConfig.title, description = siteConfig.description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, siteConfig.origin);
+const shareImage = new URL("/images/live-matches.png", siteConfig.origin);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#122C24" />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="icon" type="image/png" href="/images/app-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteConfig.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:image" content={shareImage.href} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要内容</a>
+    <SiteHeader />
+    <main id="main-content"><slot /></main>
+    <SiteFooter />
+  </body>
+</html>
