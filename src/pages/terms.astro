@@ -1,0 +1,17 @@
+---
+import LegalPage from "../components/LegalPage.astro";
+import { siteConfig } from "../config/site";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="服务条款｜i足球" description="查看 i足球的使用规则、会员与内容说明。">
+  <LegalPage title="服务条款" intro={"生效日期：2026年7月29日。服务提供方：" + siteConfig.publisherName + "。"}>
+    <section><h2>服务范围</h2><p>i足球提供比赛信息、实时事件、球队与联赛数据、收藏、账号和相关数字内容。赛事数据可能因数据源、网络或比赛状态发生延迟、修正或缺失。</p></section>
+    <section><h2>账号责任</h2><p>用户应提供真实、合法的信息并妥善保管登录凭证。不得利用服务发布违法内容、干扰系统、批量抓取数据或侵害他人权益。</p></section>
+    <section><h2>会员与内购</h2><p>会员和球币通过 Apple 应用内购买完成，价格、周期与权益以购买页面显示为准。自动续期订阅由 Apple 管理，用户可在 Apple 账号的订阅设置中取消。退款按照 Apple 的适用规则处理。</p></section>
+    <section><h2>数据与 AI 内容</h2><p>比赛数据和 AI 数据用于赛事信息参考，不构成对比赛结果的保证，也不构成博彩、投资或其他决策建议。用户应独立判断并承担使用相关信息的风险。</p></section>
+    <section><h2>知识产权与第三方内容</h2><p>i足球的软件、界面和品牌内容受适用法律保护。球队名称、赛事标识和其他第三方内容的权利归相应权利人所有，使用范围以合法授权和数据服务协议为限。</p></section>
+    <section><h2>服务暂停与终止</h2><p>为维护安全、遵守法律、处理不可抗力或改进服务，我们可能调整、暂停或终止部分功能。对于可预见的重要变更，我们会通过适当方式说明；用户也可以停止使用服务并按账号删除说明注销账号。</p></section>
+    <section><h2>争议处理与联系</h2><p>与本条款或服务有关的问题，双方应先通过技术支持页所列联系方式协商处理；协商未解决的，按照适用法律规定的争议解决途径处理。</p></section>
+  </LegalPage>
+</BaseLayout>
