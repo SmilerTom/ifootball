@@ -8,10 +8,11 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test": "vitest run",
+    "test": "vitest run tests/*.test.ts",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "verify": "npm run check && npm run test && npm run test:e2e"
+    "verify": "npm run check && npm run test && npm run test:e2e",
+    "verify:production": "npm run build && node scripts/verify-dist.mjs"
   },
   "dependencies": {
     "astro": "7.1.5"
