@@ -1,9 +1,10 @@
 ---
+import { sitePath } from "../config/site";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 Astro.response.status = 404;
 ---
 
 <BaseLayout title="页面未找到｜i足球" description="该页面不存在，请返回 i足球首页或访问技术支持。">
-  <div class="content-shell"><h1>页面未找到</h1><p>你访问的地址不存在或已经变更。</p><section class="content-section"><p><a href="/">返回首页</a> · <a href="/support">技术支持</a></p></section></div>
+  <div class="content-shell"><h1>页面未找到</h1><p>你访问的地址不存在或已经变更。</p><section class="content-section"><p><a href={sitePath("/")}>返回首页</a> · <a href={sitePath("/support")}>技术支持</a></p></section></div>
 </BaseLayout>

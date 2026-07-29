@@ -24,6 +24,7 @@ npm run verify
 生产构建必须由部署环境提供以下值：
 
 - `PUBLIC_SITE_ORIGIN`：发行方控制的 HTTPS 网站根地址。
+- `PUBLIC_BASE_PATH`：项目站点的路径前缀；GitHub Pages 仓库站点使用 `/ifootball`，域名根路径部署时可不设置。
 - `PUBLIC_SUPPORT_EMAIL`：已验证可收信的客服邮箱。
 - `PUBLIC_PUBLISHER_NAME`：App Store 和法律页面使用的发行主体全称。
 - `PUBLIC_LEGAL_APPROVAL_ID`：发行方用于确认隐私政策和服务条款已经审核的内部记录标识。
@@ -45,3 +46,7 @@ npm run verify:production
 - User Privacy Choices URL：`/account-deletion`
 
 部署 `dist` 到支持 HTTPS 和静态文件的 CDN。发布后必须再次检查以上 URL 均无需登录即可访问。
+
+## GitHub Pages
+
+生产产物发布到 `SmilerTom/ifootball` 的 `gh-pages` 分支后，网站地址为 `https://smilertom.github.io/ifootball/`。发布前必须执行静态检查、单元测试、生产构建和产物检查。

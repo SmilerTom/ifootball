@@ -1,14 +1,14 @@
 ---
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
-import { siteConfig } from "../config/site";
+import { siteConfig, sitePath } from "../config/site";
 import "../styles/global.css";
 
 interface Props { title?: string; description?: string; }
 
 const { title = siteConfig.title, description = siteConfig.description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, siteConfig.origin);
-const shareImage = new URL("/images/live-matches.png", siteConfig.origin);
+const shareImage = new URL(sitePath("/images/live-matches.png"), siteConfig.origin);
 ---
 
 <!doctype html>
@@ -19,7 +19,7 @@ const shareImage = new URL("/images/live-matches.png", siteConfig.origin);
     <meta name="description" content={description} />
     <meta name="theme-color" content="#122C24" />
     <link rel="canonical" href={canonical.href} />
-    <link rel="icon" type="image/png" href="/images/app-icon.png" />
+    <link rel="icon" type="image/png" href={sitePath("/images/app-icon.png")} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteConfig.name} />
     <meta property="og:title" content={title} />

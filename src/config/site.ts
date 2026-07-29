@@ -8,6 +8,8 @@ function read(env: Environment, key: string): string { return env[key]?.trim() ?
 
 function parseUrl(value: string, key: string): URL { let url: URL; try { url = new URL(value); } catch { throw new Error(key + " must be an absolute HTTPS URL"); } if (url.protocol !== "https:") throw new Error(key + " must be an absolute HTTPS URL"); return url; }
 
+export function sitePath(path: string, base = import.meta.env.BASE_URL): string { const segment = base.replace(/^\/+|\/+$/g, ""); return (segment ? "/" + segment : "") + (path.startsWith("/") ? path : "/" + path); }
+
 export function createSiteConfig(env: Environment, production: boolean): SiteConfig {
   const originValue = read(env, "PUBLIC_SITE_ORIGIN"); const supportEmail = read(env, "PUBLIC_SUPPORT_EMAIL"); const publisherName = read(env, "PUBLIC_PUBLISHER_NAME"); const appStoreValue = read(env, "PUBLIC_APP_STORE_URL"); const legalApprovalId = read(env, "PUBLIC_LEGAL_APPROVAL_ID");
   if (production) { const required = [["PUBLIC_SITE_ORIGIN", originValue], ["PUBLIC_SUPPORT_EMAIL", supportEmail], ["PUBLIC_PUBLISHER_NAME", publisherName], ["PUBLIC_LEGAL_APPROVAL_ID", legalApprovalId]]; const missing = required.filter((entry) => !entry[1]).map((entry) => entry[0]); if (missing.length) throw new Error("Missing production configuration: " + missing.join(", ")); }

@@ -10,4 +10,7 @@ const forbidden = ["http://localhost:4321", "客服邮箱将在正式发布前�
 
 for (const value of forbidden) { if (html.includes(value)) throw new Error("Production artifact contains forbidden value: " + value); }
 
+const baseSegment = (process.env.PUBLIC_BASE_PATH ?? "").replace(/^\/+|\/+$/g, "");
+if (baseSegment) { const prefix = "/" + baseSegment; const publicPaths = [...html.matchAll(/(?:href|src)="(\/[^"]*)"/g)].map((match) => match[1]); const invalidPath = publicPaths.find((path) => path !== prefix && !path.startsWith(prefix + "/")); if (invalidPath) throw new Error("Production artifact contains a path outside " + prefix + ": " + invalidPath); }
+
 console.log("Production artifact verified: " + required.length + " required files");

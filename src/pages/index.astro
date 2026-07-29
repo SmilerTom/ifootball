@@ -1,21 +1,21 @@
 ---
 import PhoneScreenshot from "../components/PhoneScreenshot.astro";
 import StoreButton from "../components/StoreButton.astro";
-import { siteConfig } from "../config/site";
+import { siteConfig, sitePath } from "../config/site";
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout>
   <section class="hero" id="download" aria-labelledby="hero-title">
     <div class="hero-copy"><p class="hero-kicker">实时比赛情报</p><h1 id="hero-title">i足球</h1><p class="hero-tagline">实时比分与赛事数据，一屏掌握</p><p class="hero-detail">关注比赛进程、关键事件与 AI 数据。</p><StoreButton /></div>
-    <div class="hero-shot"><PhoneScreenshot src="/images/live-matches.png" alt="i足球进行中比赛列表，展示实时比分与比赛事件时间线" caption="实时赛况" eager /></div>
+    <div class="hero-shot"><PhoneScreenshot src={sitePath("/images/live-matches.png")} alt="i足球进行中比赛列表，展示实时比分与比赛事件时间线" caption="实时赛况" eager /></div>
   </section>
   <section class="feature-band" aria-labelledby="ai-title">
     <div class="feature-copy"><p class="section-kicker">清晰的数据视图</p><h2 id="ai-title">关注赛前 AI 数据</h2><p>集中查看比赛、球队与平均数据，所有内容仅作赛事信息参考。</p></div>
-    <PhoneScreenshot src="/images/ai.png" alt="i足球 AI 页面，展示比赛双方和平均数据" caption="AI 数据" />
+    <PhoneScreenshot src={sitePath("/images/ai.png")} alt="i足球 AI 页面，展示比赛双方和平均数据" caption="AI 数据" />
   </section>
   <section class="download-band" aria-labelledby="download-title">
-    <img src="/images/app-icon.png" width="96" height="96" alt="i足球 App 图标" />
+    <img src={sitePath("/images/app-icon.png")} width="96" height="96" alt="i足球 App 图标" />
     <div><h2 id="download-title">随时关注比赛进程</h2><p>{siteConfig.appStoreUrl ? "i足球已在 App Store 上线。" : "i足球即将登陆 App Store。"}</p></div>
   </section>
 </BaseLayout>
