@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /ifootball/
+Sitemap: https://smilertom.github.io/ifootball/sitemap.xml
