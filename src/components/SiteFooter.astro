@@ -6,7 +6,7 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="site-footer-inner">
-    <nav class="footer-links" aria-label="页脚导航"><a href={sitePath("/support")}>技术支持</a><a href={sitePath("/privacy")}>隐私政策</a><a href={sitePath("/terms")}>服务条款</a><a href={sitePath("/account-deletion")}>账号删除</a>{siteConfig.supportEmail && <a href={"mailto:" + siteConfig.supportEmail}>{siteConfig.supportEmail}</a>}</nav>
+    <nav class="footer-links" aria-label="页脚导航"><a href={sitePath("/")}>首页</a><a href={sitePath("/support")}>技术支持</a><a href={sitePath("/privacy")}>隐私政策</a><a href={sitePath("/terms")}>服务条款</a><a href={sitePath("/account-deletion")}>账号删除</a>{siteConfig.supportEmail && <a href={"mailto:" + siteConfig.supportEmail}>{siteConfig.supportEmail}</a>}</nav>
     <p>© {year} {siteConfig.publisherName}</p>
   </div>
 </footer>

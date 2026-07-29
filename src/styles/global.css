@@ -10,7 +10,7 @@ a { color: inherit; }
 .site-header-inner, .site-footer-inner { width: min(calc(100% - 32px), var(--content)); height: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
 .wordmark { font-size: 24px; font-weight: 800; text-decoration: none; }
 .site-nav, .footer-links { display: flex; align-items: center; gap: 24px; }
-.support-link, .footer-links a { text-decoration: none; }
+.home-link, .support-link, .footer-links a { text-decoration: none; }
 .store-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 1px solid transparent; border-radius: 8px; background: var(--brand); color: #ffffff; font-size: 16px; font-weight: 700; text-decoration: none; }
 .store-button[aria-disabled="true"] { background: #52645e; cursor: default; }
 .app-store-badge { display: inline-block; min-height: 48px; }
