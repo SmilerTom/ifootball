@@ -7,12 +7,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout>
   <section class="hero" id="download" aria-labelledby="hero-title">
-    <div class="hero-copy"><p class="hero-kicker">实时比赛情报</p><h1 id="hero-title">i足球</h1><p class="hero-tagline">实时比分与赛事数据，一屏掌握</p><p class="hero-detail">关注比赛进程、关键事件与 AI 数据。</p><StoreButton /></div>
+    <div class="hero-copy"><p class="hero-kicker">实时比赛情报</p><h1 id="hero-title">i足球</h1><p class="hero-tagline">实时比分与赛事数据，一屏掌握</p><p class="hero-detail">关注比赛进程、关键事件与详细统计。</p><StoreButton /></div>
     <div class="hero-shot"><PhoneScreenshot src={sitePath("/images/live-matches.png")} alt="i足球进行中比赛列表，展示实时比分与比赛事件时间线" caption="实时赛况" eager /></div>
   </section>
-  <section class="feature-band" aria-labelledby="ai-title">
-    <div class="feature-copy"><p class="section-kicker">清晰的数据视图</p><h2 id="ai-title">关注赛前 AI 数据</h2><p>集中查看比赛、球队与平均数据，所有内容仅作赛事信息参考。</p></div>
-    <PhoneScreenshot src={sitePath("/images/ai.png")} alt="i足球比赛统计页面，展示双方射门、进攻和控球数据" caption="AI 数据" />
+  <section class="feature-band" aria-labelledby="stats-title">
+    <div class="feature-copy"><p class="section-kicker">全面的比赛详情</p><h2 id="stats-title">查看比赛详情与统计</h2><p>集中查看双方射门、进攻、控球率等统计数据，快速了解比赛表现。</p></div>
+    <PhoneScreenshot src={sitePath("/images/ai.png")} alt="i足球比赛统计页面，展示双方射门、进攻和控球数据" caption="比赛统计" />
   </section>
   <section class="download-band" aria-labelledby="download-title">
     <img src={sitePath("/images/app-icon.png")} width="96" height="96" alt="i足球 App 图标" />
