@@ -5,9 +5,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout title="技术支持｜i足球" description="获取 i足球使用帮助与客服联系方式。">
   <div class="content-shell">
-    <h1>技术支持</h1><p>获取 i足球的使用帮助、购买说明和账号支持。</p>
+    <h1>技术支持</h1><p>获取 i足球的赛事数据、AI 分析和账号支持。</p>
     <section class="content-section"><h2>联系我们</h2><p>运营主体：{siteConfig.publisherName}</p>{siteConfig.supportEmail ? <p>客服邮箱：<a href={"mailto:" + siteConfig.supportEmail}>{siteConfig.supportEmail}</a></p> : <p>客服邮箱将在正式发布前配置。</p>}</section>
-    <section class="content-section"><h2>常见问题</h2><h3>比分没有及时更新</h3><p>请确认网络连接正常并重新进入比赛页面。实时数据可能因赛事数据源状态出现短暂延迟。</p><h3>如何恢复购买</h3><p>在 App 的账户与会员页面选择恢复购买，并确保设备登录了原购买所使用的 Apple 账号。</p><h3>如何删除账号</h3><p>进入“账户 → 设置 → 注销账号”，完成邮箱验证码确认。详细说明见账号删除页面。</p></section>
-    <section class="content-section"><h2>支持范围</h2><p>i足球 1.0.0 支持 iOS 15 及以上系统。反馈问题时请提供系统版本、App 版本和问题发生时间，不要通过邮件发送密码或 Apple 交易凭证。</p></section>
+    <section class="content-section"><h2>常见问题</h2><h3>比分没有及时更新</h3><p>请确认网络连接正常并重新进入比赛页面。实时数据可能因赛事数据源状态出现短暂延迟。</p><h3>AI 赛事预警如何理解</h3><p>AI 预警和赔率趋势基于赛事及市场数据生成，仅供体育信息参考，不保证比赛结果，也不提供下注或资金交易。</p><h3>如何删除账号</h3><p>进入“账户 → 设置 → 注销账号”，完成邮箱验证码确认。详细说明见账号删除页面。</p></section>
+    <section class="content-section"><h2>支持范围</h2><p>i足球 1.0.0 的系统兼容性以 App Store 页面为准。反馈问题时请提供设备系统版本、App 版本和问题发生时间，不要通过邮件发送密码、验证码或认证令牌。</p></section>
   </div>
 </BaseLayout>
