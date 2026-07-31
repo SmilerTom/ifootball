@@ -16,7 +16,7 @@ export function createSiteConfig(env: Environment, production: boolean): SiteCon
   if (supportEmail && !EMAIL_PATTERN.test(supportEmail)) throw new Error("PUBLIC_SUPPORT_EMAIL must be a valid email address");
   let origin: URL; try { origin = new URL(originValue || "http://localhost:4321"); } catch { throw new Error("PUBLIC_SITE_ORIGIN must be an absolute URL"); }
   if (production && origin.protocol !== "https:") throw new Error("PUBLIC_SITE_ORIGIN must use HTTPS in production");
-  return { name: "i足球", title: "i足球｜实时比分与赛事数据", description: "关注实时比分、关键比赛事件与详细统计。", origin, supportEmail, publisherName: publisherName || "i足球", appStoreUrl: appStoreValue ? parseUrl(appStoreValue, "PUBLIC_APP_STORE_URL") : null };
+  return { name: "i足球", title: "i足球｜实时比分与AI赛事分析", description: "关注实时比分、比赛事件、赔率趋势与AI赛事预警。", origin, supportEmail, publisherName: publisherName || "i足球", appStoreUrl: appStoreValue ? parseUrl(appStoreValue, "PUBLIC_APP_STORE_URL") : null };
 }
 
 export const siteConfig = createSiteConfig(import.meta.env as unknown as Environment, import.meta.env.PROD);

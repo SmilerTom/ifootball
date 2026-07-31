@@ -3,13 +3,12 @@ import policySource from "../../privacy/index.html?raw";
 import LegalPage from "../components/LegalPage.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const source = policySource.replaceAll("蚂蚁足球", "i足球");
-const policyBody = source.match(/<article class="policy-body">([\s\S]*?)<\/article>/)?.[1];
+const policyBody = policySource.match(/<article class="policy-body">([\s\S]*?)<\/article>/)?.[1];
 if (!policyBody) throw new Error("Privacy policy article content is missing");
 ---
 
-<BaseLayout title="隐私政策｜i足球" description="i足球隐私政策，说明 i足球如何收集、使用、存储和保护用户信息。">
-  <LegalPage title="隐私政策" intro="本政策说明我们在您使用 i足球网站及移动应用时，如何收集、使用、存储、共享和保护您的信息，以及您如何管理相关信息。运营主体：LUCASOFT LTD。更新日期：2026年7月29日。">
+<BaseLayout title="隐私政策｜i足球" description="i足球隐私政策，说明账号、设备信息、AI赛事分析及相关数据的处理方式。">
+  <LegalPage title="隐私政策" intro="本政策说明我们在提供实时比分、赛事数据和 AI 赛事分析服务时如何处理您的信息。运营主体：LUCASOFT LTD。更新日期：2026年7月31日。">
     <article class="privacy-policy" set:html={policyBody} />
   </LegalPage>
 </BaseLayout>
